@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+.navbar {
+    position: fixed; /* Stays at the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #79252a; /* Dark red/maroon from the image */
+    padding: 10px 0;
+    z-index: 1000; /* Ensures it's on top of other content */
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    color:white;
+
+    
+}
+
+.navbar-link {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 0 15px;
+    font-weight:  700px;;
+    
+}
+
+.logout {
+    margin-left: auto; /* Pushes 'Logout' to the right */
+    padding-right: 20px;
+}
+

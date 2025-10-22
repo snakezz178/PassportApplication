@@ -1,0 +1,100 @@
+/* ✅ Background image covering full page */
+.login-page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('../assets/bg.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 0 5%;
+  font-family: "Arial", sans-serif;
+  font-size:20px;
+}
+
+/* ✅ Login card styling */
+.login-container {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+/* ✅ Logo styling */
+.logo {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* ✅ Button styling */
+.connect-button {
+  background-color: #79252a;
+  border: none;
+  color: white;
+  padding:  40px 40px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 25px;
+  font-weight:bold;
+  transition: background-color 0.3s ease;
+}
+
+.connect-button:hover {
+  background-color: #32181a;
+}
+
+/* ✅ Error text */
+.error-text {
+  color: red;
+  margin-top: 15px;
+}
+
+/* ✅ Blockchain illustration styling */
+.illustration-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.illustration {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Floating animation for a dynamic effect */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* ✅ Responsive design for smaller screens */
+@media (max-width: 768px) {
+  .login-page {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .illustration-container {
+    margin-top: 30px;
+  }
+
+  .illustration {
+    max-width: 300px;
+  }
+}

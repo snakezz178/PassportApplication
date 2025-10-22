@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@helia/json": "^5.0.1",
+    "@helia/unixfs": "^6.0.1",
+    "axios": "^1.12.2",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "helia": "^6.0.5",
+    "ipfs-http-client": "^60.0.1",
+    "multer": "^2.0.2",
+    "multiformats": "^13.4.1",
+    "path": "^0.12.7",
+    "pdfjs-dist": "^5.4.296",
+    "tesseract.js": "^6.0.1"
+  }
+}
